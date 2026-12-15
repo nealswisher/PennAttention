@@ -2,6 +2,10 @@ body {
   max-width: 40em;
   margin: 1em;
   line-height: 1.5;
+  p {
+  text-align: justify;
+  hyphens: auto;
+}
 }
 
 nav {
@@ -10,10 +14,7 @@ nav {
 h1 {
   margin-bottom: 1em;
 }
-p {
-  text-align: justify;
-  hyphens: auto;
-}
+
 
 nav a[aria-current="page"] {
   font-weight: bold;
