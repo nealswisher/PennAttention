@@ -4,9 +4,9 @@ body {
   line-height: 1.5;
   background: #111;
   color: #ddd;
-  p {
-  text-align: justify;
 }
+p {
+  text-align: justify;
 }
 a {
   color: #8cb4ff;
