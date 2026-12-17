@@ -36,14 +36,13 @@ header h1 {
 }
 
 header {
-  border-bottom: 1px solid #888;
+  border-bottom: .8px solid #777;
   color: #e0e0e0;
   padding-bottom: 0.5em;
   margin-bottom: 1em;
 }
 
 footer {
- border-top: 3px dashed; 
   margin-top: 2em;
   font-size: 0.9em;
   color: #e0e0e0;
