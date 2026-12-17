@@ -22,7 +22,7 @@ a:hover {
 
 
 nav {
-  margin-bottom: .5em;
+  margin-bottom: .2em;
 }
 h1 {
   margin-bottom: 1em;
@@ -35,7 +35,7 @@ header h1 {
 header {
   border-bottom: 1px solid;
   padding-bottom: 0.5em;
-  margin-bottom: .5em;
+  margin-bottom: 1em;
 }
 
 nav a[aria-current="page"] {
