@@ -9,11 +9,11 @@ p {
   text-align: justify;
 }
 a {
-  color: #8cb4ff;
+  color: inherit;
 }
 
 a:visited {
-  color: #c9a7ff;
+  color: inherit;
 }
 
 a:hover {
