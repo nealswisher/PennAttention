@@ -3,7 +3,7 @@ body {
   margin: 1em;
   line-height: 1.5;
   background: #111;
-  color: #ddd;
+  color: #fff;
 }
 p {
   text-align: justify;
@@ -30,7 +30,6 @@ h1 {
 header h1 {
   font-size: 2.5em;
   font-weight: normal;
-  text-transform: uppercase;
   margin: 0;
 }
 header {
