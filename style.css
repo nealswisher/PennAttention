@@ -23,6 +23,7 @@ a:hover {
 
 nav {
   margin-bottom: .1em;
+  font-size: 0.9em;
 }
 h1 {
   margin-bottom: 1em;
@@ -38,6 +39,7 @@ header {
   color: #000;
  */
   border-bottom: 1px solid #888;
+  color: #f0f0f0;
   padding-bottom: 0.5em;
   margin-bottom: 1em;
 }
