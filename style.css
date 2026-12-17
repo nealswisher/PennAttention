@@ -43,7 +43,7 @@ header {
 }
 
 footer {
- border-top: 3px dash; 
+ border-top: 3px dashed; 
   margin-top: 2em;
   font-size: 0.9em;
   color: #e0e0e0;
