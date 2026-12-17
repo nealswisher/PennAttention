@@ -35,15 +35,18 @@ header h1 {
 }
 
 header {
-/*  background: #fff;
-  color: #000;
- */
   border-bottom: 1px solid #888;
   color: #f0f0f0;
   padding-bottom: 0.5em;
   margin-bottom: 1em;
 }
 
+footer {
+ /* border-top: 3px solid; */
+  margin-top: 2em;
+  font-size: 0.9em;
+  color: #f0f0f0;
+}
 nav a[aria-current="page"] {
   font-weight: bold;
 }
