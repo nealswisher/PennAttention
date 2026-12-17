@@ -34,8 +34,9 @@ header h1 {
 }
 
 header {
-  background: #fff;
+/*  background: #fff;
   color: #000;
+ */
   border-bottom: 1px solid;
   padding-bottom: 0.5em;
   margin-bottom: 1em;
