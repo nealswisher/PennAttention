@@ -4,6 +4,7 @@ body {
   line-height: 1.5;
   background: #111;
   color: #fff;
+  size: 1.1em;
 }
 p {
   text-align: justify;
