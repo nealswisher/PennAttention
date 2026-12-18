@@ -18,7 +18,8 @@ a:visited {
 }
 
 a:hover {
-  color: #ffd27f;
+/*  color: #ffd27f;*/
+color:#b04a4a;
 }
 
 
